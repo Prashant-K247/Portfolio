@@ -10,9 +10,7 @@ export default function Hero() {
     >
       {/* Resume Button */}
 
-      <div className="absolute inset-0 flex flex-col justify-center gap-8 mt-16">
-        
-
+      <div className="absolute inset-0 flex flex-col justify-center sm:gap-15 mt-30">
         {/* Line 1 - above the photo */}
         <div className="relative z-20">
           <ScrollVelocity
