@@ -10,12 +10,12 @@ export default function About() {
   return (
     <section
       id="about"
-      className="min-h-screen w-full bg-transparent px-8 md:px-20 lg:px-28 py-12"
+      className="min-h-screen w-full bg-transparent px-5 sm:px-8 md:px-20 lg:px-28 py-10 md:py-12"
     >
-      <div className="grid grid-cols-1 lg:grid-cols-12 gap-20 lg:gap-30 ">
+      <div className="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-30 ">
 
         {/* Left Side - ABOUT label */}
-        <div className="lg:col-span-3 mt-10">
+        <div className="lg:col-span-3 mt-4 lg:mt-10">
           <Shuffle
             text="ABOUT"
             shuffleDirection="right"
@@ -35,8 +35,8 @@ export default function About() {
         </div>
 
         {/* Right Side - heading + body */}
-        <div className=" lg:col-span-9 sm:mt-20 md:mt-25 lg:mt-40">
-          <h2 className="text-2xl md:text-5xl lg:text-6xl font-medium leading-tight tracking-tight text-neutral-900 whitespace-pre-line mb-16">
+        <div className="mt-8 sm:mt-20 md:mt-25 lg:col-span-9 lg:mt-40">
+          <h2 className="text-2xl md:text-5xl lg:text-6xl font-medium leading-tight tracking-tight text-neutral-900 whitespace-pre-line mb-8 sm:mb-16">
             {heading}
           </h2>
 

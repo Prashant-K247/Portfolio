@@ -39,11 +39,11 @@ export default function Contact() {
   return (
     <section
       id="contact"
-      className="min-h-screen bg-transparent text-white px-10 md:px-20 py-28 flex flex-col justify-between"
+      className="min-h-screen bg-transparent text-white px-5 sm:px-10 md:px-20 py-16 sm:py-28 flex flex-col justify-between"
     >
 
       <div
-        className="relative h-60 w-full"
+        className="relative h-40 sm:h-60 w-full"
       >
         <TextPressure
           text="Let's Connect"
@@ -62,7 +62,7 @@ export default function Contact() {
         <div
         ref={containerRef}
         style={{position: 'relative'}} 
-        className='flex justify-center sm:text-xl md:text-2xl lg:text-4xl'
+        className='flex justify-center text-center text-base sm:text-xl md:text-2xl lg:text-4xl leading-relaxed'
         >
           <VariableProximity
             label={'Available for Internships ● Full-time Opportunities ● Exciting Collaborations'}
@@ -77,7 +77,7 @@ export default function Contact() {
 
       {/* Contact Info */}
 
-      <div className="grid md:grid-cols-2 gap-y-8 gap-x-20 mt-20">
+      <div className="grid md:grid-cols-2 gap-y-8 gap-x-20 mt-12 sm:mt-20">
         {socials.map((item) => {
           const isEmail = item.link.startsWith("mailto:");
         
@@ -93,7 +93,7 @@ export default function Contact() {
                 {item.name}
               </p>
           
-              <p className="text-2xl md:text-3xl font-semibold transition-transform duration-300 group-hover:translate-x-2">
+              <p className="text-lg sm:text-2xl md:text-3xl font-semibold break-words transition-transform duration-300 group-hover:translate-x-2">
                 {item.value}
               </p>
             </a>
@@ -103,16 +103,16 @@ export default function Contact() {
 
       {/* Footer */}
 
-      <div className="flex flex-col md:flex-row justify-between items-center mt-28 pt-10 border-t border-neutral-800">
-          <div className="absolute left-1/2 -translate-x-1/2 z-40 ">
+      <div className="relative flex flex-col md:flex-row justify-between items-center gap-4 mt-20 sm:mt-28 pt-8 sm:pt-10 border-t border-neutral-800 text-center md:text-left">
+          <div className="relative md:absolute md:left-1/2 md:-translate-x-1/2 z-40">
             <LocalTime />
           </div>
 
-        <p className="text-neutral-500 text-lg">
+        <p className="text-neutral-500 text-sm sm:text-lg">
           © 2026 Prashant Kawadkar
         </p>
 
-        <p className="text-neutral-500 text-lg mt-4 md:mt-0">
+        <p className="text-neutral-500 text-sm sm:text-lg">
           Built with React • GSAP • Tailwind CSS
         </p>
 

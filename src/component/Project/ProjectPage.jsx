@@ -32,11 +32,11 @@ export default function ProjectPage({ project }) {
  
 
   return (
-    <main className="min-h-screen bg-[#0F0F0F] text-white">
+    <main className="min-h-screen overflow-x-clip bg-[#0F0F0F] text-white">
 
       {/* ================= HEADER ================= */}
 
-      <section className="max-w-7xl mx-auto px-8 md:px-16 pt-20">
+      <section className="max-w-7xl mx-auto px-4 sm:px-8 md:px-16 pt-16 sm:pt-20">
 
         <div className="flex flex-wrap items-center justify-between gap-6">
 
@@ -79,13 +79,13 @@ export default function ProjectPage({ project }) {
 
       {/* ================= HERO ================= */}
 
-      <section className="max-w-7xl mx-auto px-8 md:px-16 pt-20">
+      <section className="max-w-7xl mx-auto px-4 sm:px-8 md:px-16 pt-16 sm:pt-20">
 
-        <h1 className="text-6xl md:text-8xl font-black leading-none">
+        <h1 className="text-4xl sm:text-6xl md:text-8xl font-black leading-none break-words">
           {title}
         </h1>
 
-        <p className="mt-8 max-w-4xl text-xl leading-10 text-neutral-300">
+        <p className="mt-6 sm:mt-8 max-w-4xl text-lg sm:text-xl leading-8 sm:leading-10 text-neutral-300">
           {tagline}
         </p>
 
@@ -125,17 +125,17 @@ export default function ProjectPage({ project }) {
 
       {/* ================= OVERVIEW ================= */}
 
-      <section className="max-w-7xl mx-auto px-8 md:px-16 py-28">
+      <section className="max-w-7xl mx-auto px-4 sm:px-8 md:px-16 py-16 sm:py-28">
 
         <p className="uppercase tracking-[0.3em] text-neutral-500 mb-6">
           Overview
         </p>
 
-        <h2 className="text-5xl font-black mb-12">
+        <h2 className="text-3xl sm:text-5xl font-black mb-8 sm:mb-12">
           Building the Product
         </h2>
 
-        <p className="text-xl text-neutral-300 leading-10">
+        <p className="text-lg sm:text-xl text-neutral-300 leading-8 sm:leading-10">
           {overview}
         </p>
 
@@ -143,7 +143,7 @@ export default function ProjectPage({ project }) {
 
       {/* ================= FEATURES ================= */}
 
-      <section className="max-w-7xl mx-auto px-8 md:px-16 pb-32">
+      <section className="max-w-7xl mx-auto px-4 sm:px-8 md:px-16 pb-20 sm:pb-32">
 
         <p className="uppercase tracking-[0.3em] text-neutral-500 mb-10">
           Key Features
@@ -170,9 +170,9 @@ export default function ProjectPage({ project }) {
               ]}
             >
 
-              <div className="p-8 h-full">
+              <div className="p-5 sm:p-8 h-full">
 
-                <h3 className="text-2xl font-bold mb-5">
+                <h3 className="text-xl sm:text-2xl font-bold mb-5">
                   {feature}
                 </h3>
 
@@ -194,7 +194,7 @@ export default function ProjectPage({ project }) {
 
       {/* ================= TECH STACK ================= */}
 
-      <section className="max-w-7xl mx-auto px-8 md:px-16 pb-32">
+      <section className="max-w-7xl mx-auto px-4 sm:px-8 md:px-16 pb-20 sm:pb-32">
 
         <p className="uppercase tracking-[0.3em] text-neutral-500 mb-10">
           Technology Stack
@@ -214,7 +214,7 @@ export default function ProjectPage({ project }) {
             animated={false}
             colors={["#8b5cf6", "#3b82f6", "#06b6d4"]}
           >
-            <div className="p-8">
+            <div className="p-5 sm:p-8">
               <h3 className="text-2xl font-bold mb-8">
                 Frontend
               </h3>
@@ -245,7 +245,7 @@ export default function ProjectPage({ project }) {
             animated={false}
             colors={["#8b5cf6", "#3b82f6", "#06b6d4"]}
           >
-            <div className="p-8">
+            <div className="p-5 sm:p-8">
               <h3 className="text-2xl font-bold mb-8">
                 Backend
               </h3>
@@ -277,7 +277,7 @@ export default function ProjectPage({ project }) {
               animated={false}
               colors={["#8b5cf6", "#3b82f6", "#06b6d4"]}
             >
-              <div className="p-8">
+              <div className="p-5 sm:p-8">
                 <h3 className="text-2xl font-bold mb-8">
                   AI
                 </h3>
@@ -309,7 +309,7 @@ export default function ProjectPage({ project }) {
             animated={false}
             colors={["#8b5cf6", "#3b82f6", "#06b6d4"]}
           >
-            <div className="p-8">
+            <div className="p-5 sm:p-8">
               <h3 className="text-2xl font-bold mb-8">
                 Tools
               </h3>
@@ -369,7 +369,7 @@ export default function ProjectPage({ project }) {
 
       {/* ================= CHALLENGES ================= */}
 
-      <section className="max-w-7xl mx-auto px-8 md:px-16 pb-24">
+      <section className="max-w-7xl mx-auto px-4 sm:px-8 md:px-16 pb-16 sm:pb-24">
 
         <BorderGlow
           edgeSensitivity={0}
@@ -383,18 +383,18 @@ export default function ProjectPage({ project }) {
           colors={["#8b5cf6", "#3b82f6", "#06b6d4"]}
         >
 
-          <div className="p-10">
-            <h2 className="text-4xl font-black mb-8">
+          <div className="p-5 sm:p-10">
+            <h2 className="text-2xl sm:text-4xl font-black mb-6 sm:mb-8">
               Challenges
             </h2>
-            <p className="text-xl text-neutral-300 leading-10">
+            <p className="text-lg sm:text-xl text-neutral-300 leading-8 sm:leading-10">
               {challenges}
             </p>
           </div>
         </BorderGlow>
       </section>
       {/* ================= LEARNINGS ================= */}
-      <section className="max-w-7xl mx-auto px-8 md:px-16 pb-32">
+      <section className="max-w-7xl mx-auto px-4 sm:px-8 md:px-16 pb-20 sm:pb-32">
 
         <BorderGlow
           edgeSensitivity={0}
@@ -408,13 +408,13 @@ export default function ProjectPage({ project }) {
           colors={["#8b5cf6", "#3b82f6", "#06b6d4"]}
         >
 
-          <div className="p-10">
+          <div className="p-5 sm:p-10">
 
-            <h2 className="text-4xl font-black mb-8">
+            <h2 className="text-2xl sm:text-4xl font-black mb-6 sm:mb-8">
               What I Learned
             </h2>
 
-            <p className="text-xl text-neutral-300 leading-10">
+            <p className="text-lg sm:text-xl text-neutral-300 leading-8 sm:leading-10">
               {learnings}
             </p>
 
@@ -424,7 +424,7 @@ export default function ProjectPage({ project }) {
 
       {/* ================= STATS ================= */}
 
-      <section className="max-w-7xl mx-auto px-8 md:px-16 pb-36">
+      <section className="max-w-7xl mx-auto px-4 sm:px-8 md:px-16 pb-24 sm:pb-36">
 
         <div className="grid md:grid-cols-3 gap-8">
 
@@ -443,9 +443,9 @@ export default function ProjectPage({ project }) {
               colors={["#8b5cf6", "#3b82f6", "#06b6d4"]}
             >
 
-              <div className="p-10 text-center">
+              <div className="p-6 sm:p-10 text-center">
 
-                <div className="text-6xl font-black">
+                <div className="text-4xl sm:text-6xl font-black">
 
                   <CountUp
                     from={0}
@@ -474,7 +474,7 @@ export default function ProjectPage({ project }) {
 
       <section className="border-t border-neutral-800">
 
-        <div className="max-w-7xl mx-auto px-8 md:px-16 py-20 flex flex-col md:flex-row justify-between items-center gap-8">
+        <div className="max-w-7xl mx-auto px-4 sm:px-8 md:px-16 py-14 sm:py-20 flex flex-col md:flex-row justify-between items-center gap-8 text-center md:text-left">
 
           <Link
             to="/"

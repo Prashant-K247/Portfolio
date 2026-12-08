@@ -33,9 +33,9 @@ export default function Experience() {
   return (
     <section
       id="experience"
-      className="min-h-screen bg-transparent text-white px-10 md:px-20 py-28"
+      className="min-h-screen bg-transparent text-white px-5 sm:px-10 md:px-20 py-16 sm:py-28"
     >
-      <div className="grid lg:grid-cols-12 gap-16">
+      <div className="grid lg:grid-cols-12 gap-8 lg:gap-16">
 
         {/* Left Side */}
         <div className="lg:col-span-3">
@@ -44,7 +44,7 @@ export default function Experience() {
             Career
           </p>
 
-          <h2 className="text-4xl md:text-8xl font-black mb-16">
+          <h2 className="text-4xl sm:text-6xl md:text-8xl font-black mb-10 lg:mb-16">
             EXPERIENCE
           </h2>
 
@@ -92,7 +92,7 @@ export default function Experience() {
 
         {/* Right Side */}
 
-        <div className="lg:col-span-9 space-y-6 mt-50">
+        <div className="lg:col-span-9 space-y-6 lg:mt-50">
 
           {/* Internship */}
 
@@ -113,7 +113,7 @@ export default function Experience() {
 
                 <div>
 
-                  <h3 className="text-4xl font-bold">
+                  <h3 className="text-2xl sm:text-4xl font-bold">
                     Frontend Developer Intern
                   </h3>
 
@@ -162,7 +162,7 @@ export default function Experience() {
 
         </div>
 
-        <div className="lg:col-span-full space-y-6 -mt-10">
+        <div className="lg:col-span-full space-y-6 mt-4 lg:-mt-10">
             <BorderGlow
             edgeSensitivity={0}
             glowColor="40 80 80"

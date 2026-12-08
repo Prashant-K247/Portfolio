@@ -62,38 +62,25 @@ export default function Header() {
           target="_blank"
           rel="noopener noreferrer"
           className="
-            
             absolute
-            top-8
-            right-9
+            top-4
+            right-20
+            sm:top-8
             md:right-28
             z-30
             group
           "
         >
           <div
-            className="
-              flex items-center gap-3
-              px-5 py-4
-              rounded-full
-              bg-white/10
-              backdrop-blur-md
-              border border-white/20
-              shadow-[0_8px_30px_rgba(0,0,0,0.12)]
-              transition-all duration-300
-              hover:bg-white
-              hover:text-gray-950
-              hover:scale-105
-            "
+            className=" flex items-center gap-3 px-4 py-4 sm:px-5 sm:py-4 rounded-full bg-white/10 backdrop-blur-md border border-white/20 shadow-[0_8px_30px_rgba(0,0,0,0.12)] transition-all duration-300 hover:bg-white hover:text-gray-950 hover:scale-105"
           >
-            <span className="text-sm md:text-base font-bold tracking-[0.18em] text-gray-700">
+            <span className="text-xs sm:text-sm md:text-base font-bold tracking-[0.12em] sm:tracking-[0.18em] text-gray-700">
               RESUME 
             </span>
           </div>
       </a>
       
-      <div className=" humane flex items-center justify-between px-8 py-6">
-        
+      <div className=" humane flex items-center justify-between px-4 py-4 sm:px-8 sm:py-6">
         {/* Bubble Menu */}
         <BubbleMenu
           logo={logo}
@@ -101,7 +88,7 @@ export default function Header() {
           menuAriaLabel="Toggle navigation"
           menuBg="#f6f4f0"
           menuContentColor="#111111"
-          useFixedPosition={false}
+          useFixedPosition
           animationEase="back.out(1.5)"
           animationDuration={0.5}
           staggerDelay={0.12}

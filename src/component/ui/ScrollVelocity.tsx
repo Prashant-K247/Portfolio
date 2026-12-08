@@ -139,7 +139,7 @@ const VelocityText: React.FC<VelocityTextProps> = ({
   return (
     <div className={`${parallaxClassName} relative overflow-hidden`} style={parallaxStyle}>
       <motion.div
-        className={`${scrollerClassName} flex whitespace-nowrap humane text-center text-[154px] tracking-[0.3rem] drop-shadow md:leading-32`}
+        className={`${scrollerClassName} flex whitespace-nowrap humane text-center text-[clamp(2rem,10vw,154px)] tracking-[0.3rem] drop-shadow md:text-[154px] md:leading-32`}
 
         style={{ x, ...scrollerStyle }}
       >

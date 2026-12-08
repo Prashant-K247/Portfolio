@@ -100,19 +100,19 @@ export default function Project() {
 
       <section
         id="projects"
-        className="min-h-screen bg-transparent text-white py-24"
+        className="min-h-screen bg-transparent text-white py-16 sm:py-24"
       >
-        <div className="px-10 md:px-20 mb-20">
+        <div className="px-5 sm:px-10 md:px-20 mb-12 sm:mb-20">
           <p className="uppercase tracking-[0.3em] text-neutral-400 mb-1">
             Selected Work
           </p>
 
-          <h2 className="text-6xl md:text-8xl font-black text-orange-50 mt-1">
+          <h2 className="text-5xl sm:text-6xl md:text-8xl font-black text-orange-50 mt-1">
             PROJECTS
           </h2>
         </div>
 
-        <div className="h-150 overflow-hidden">
+        <div className="h-[min(37.5rem,80svh)] overflow-hidden">
           <FlowingMenu
             items={projects}
             speed={7}
@@ -129,13 +129,13 @@ export default function Project() {
 
       <section
         id="skills"
-        className="bg-transparent text-white px-10 md:px-20 py-30"
+        className="bg-transparent text-white px-5 sm:px-10 md:px-20 py-16 sm:py-30"
       >
         <p className="uppercase tracking-[0.3em] text-neutral-400 mb-3">
           My Stack
         </p>
 
-        <div className="text-4xl md:text-8xl font-black mb-20">
+        <div className="text-[clamp(2rem,8vw,6rem)] font-black mb-10 sm:mb-20">
         
           <DecryptedText
             

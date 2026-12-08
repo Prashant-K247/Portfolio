@@ -129,11 +129,11 @@ function MenuItem({ link, text, subtitle, image, speed, textColor, marqueeBgColo
       style={{ color: textColor }}
     >
         <div className="flex flex-col items-center">
-          <span className="uppercase font-semibold text-[4vh]">
+          <span className="uppercase font-semibold text-[min(4vh,6vw)]">
             {text}
           </span>
         
-          <span className="mt-2 text-sm tracking-[0.25em] uppercase opacity-60">
+          <span className="mt-2 text-[0.65rem] sm:text-sm tracking-[0.1em] sm:tracking-[0.25em] uppercase opacity-60">
             {subtitle}
           </span>
         </div>
@@ -146,9 +146,9 @@ function MenuItem({ link, text, subtitle, image, speed, textColor, marqueeBgColo
         <div className="h-full w-fit flex" ref={marqueeInnerRef}>
           {[...Array(repetitions)].map((_, idx) => (
             <div className="marquee-part flex items-center shrink-0" key={idx} style={{ color: marqueeTextColor }}>
-              <span className="whitespace-nowrap uppercase font-normal text-[4vh] leading-none px-[1vw]">{text}</span>
+              <span className="whitespace-nowrap uppercase font-normal text-[min(4vh,6vw)] leading-none px-[1vw]">{text}</span>
               <div
-                className="w-50 h-[7vh] my-[2em] mx-[2vw] py-[1em] rounded-[50px] bg-cover bg-center"
+                className="w-32 sm:w-50 h-[5vh] sm:h-[7vh] my-[2em] mx-[2vw] py-[1em] rounded-[50px] bg-cover bg-center"
                 style={{ backgroundImage: `url(${image})` }}
               />
             </div>
