@@ -81,7 +81,7 @@ export default function ProjectPage({ project }) {
 
       <section className="max-w-7xl mx-auto px-4 sm:px-8 md:px-16 pt-16 sm:pt-20">
 
-        <h1 className="text-4xl sm:text-6xl md:text-8xl font-black leading-none break-words">
+        <h1 className="text-4xl sm:text-6xl md:text-8xl font-black leading-none wrap-break">
           {title}
         </h1>
 

@@ -63,8 +63,8 @@ export default function Hero() {
           showTooltip={false}
         />
       </div>
-      <div className="absolute bottom-5 right-4 sm:right-8 z-30">
-  <div className="flex items-center gap-3 bg-transparent ">
+      <div className="absolute bottom-2 right-4 sm:right-8 z-30">
+  <div className="flex items-center gap-5 bg-transparent ">
     <span className="relative flex h-3 w-3">
       <span className="absolute inline-flex h-full w-full rounded-full bg-emerald-400 opacity-70 animate-ping"></span>
       <span className="relative inline-flex h-3 w-3 rounded-full bg-emerald-500 border border-white"></span>
